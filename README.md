@@ -1,1 +1,1 @@
-This project Is apart of me learning computer vision
+This project is a part of me learning computer vision
